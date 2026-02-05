@@ -1,0 +1,8 @@
+{
+  "name": "수정본★★★ Walter's Master Studio [V.2.0] ★★★ ",
+  "description": "A comprehensive web application for YouTube creators, featuring AI-powered tools for generating and editing images, videos, prompts, and audio. It supports offline use and persists all user data locally.",
+  "requestFramePermissions": [
+    "microphone",
+    "display-capture"
+  ]
+}
